@@ -1,0 +1,56 @@
+{
+  "appId": "com.archway.kobocollect-photodownloader",
+  "productName": "KoboCollect Photo Downloader",
+  "copyright": "Copyright © 2026 ARCHWAY SARL",
+  "directories": {
+    "output": "dist-electron"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "resources",
+      "to": "resources",
+      "filter": ["**/*"]
+    }
+  ],
+  "win": {
+    "target": [
+      {"target": "nsis", "arch": ["x64"]}, 
+      {"target": "portable", "arch": ["x64"]}
+    ],
+    "icon": "resources/icon.ico",
+    "verifyUpdateCodeSignature": false,
+    "signAndEditExecutable": false,
+    "signingHashAlgorithms": []
+  },
+  "mac": {
+    "target": ["dmg", "zip"],
+    "icon": "resources/icon.icns",
+    "category": "public.app-category.productivity",
+    "hardenedRuntime": false,
+    "gatekeeperAssess": false
+  },
+  "linux": {
+    "target": ["AppImage", "deb"],
+    "icon": "resources/icon.png",
+    "category": "Utility"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "KoboCollect Photo Downloader",
+    "installerIcon": "resources/icon.ico",
+    "uninstallerIcon": "resources/icon.ico",
+    "installerHeader": "resources/icon.ico",
+    "installerHeaderIcon": "resources/icon.ico"
+  },
+  "portable": {
+    "artifactName": "${productName}-${version}-Portable.${ext}"
+  }
+}

@@ -1,0 +1,132 @@
+═══════════════════════════════════════════════════════════════════════
+                                                                       
+    📸 KOBOCOLLECT PHOTO DOWNLOADER v1.0.0                            
+                                                                       
+    Développé par ARCHWAY SARL                                        
+    © 2026 - Tous droits réservés                                     
+                                                                       
+═══════════════════════════════════════════════════════════════════════
+
+
+🎯 OBJECTIF : COMPILER L'APPLICATION EN EXÉCUTABLE
+═══════════════════════════════════════════════════════════════════════
+
+    Vous voulez transformer cette application web en un logiciel
+    Windows (.exe) que vous pouvez distribuer à vos utilisateurs.
+    
+    ✅ Tout est déjà configuré et prêt !
+
+
+🚀 COMMENT COMPILER ? (2 ÉTAPES)
+═══════════════════════════════════════════════════════════════════════
+
+    ÉTAPE 1 : Vérifiez que vous avez Node.js
+    ───────────────────────────────────────────────────────────────
+    Ouvrez un terminal et tapez :
+    
+        node --version
+    
+    Si vous voyez "v18.x.x" ou supérieur → OK ✅
+    Sinon, installez Node.js : https://nodejs.org/
+
+
+    ÉTAPE 2 : Lancez la compilation
+    ───────────────────────────────────────────────────────────────
+    Windows :
+        Double-cliquez sur → COMPILER.bat
+    
+    Mac / Linux :
+        Tapez dans un terminal → ./COMPILER.sh
+    
+    Attendez 3-5 minutes et c'est fait ! 🎉
+
+
+📦 RÉSULTAT
+═══════════════════════════════════════════════════════════════════════
+
+    Après la compilation, vous trouverez dans dist-electron/ :
+    
+    ✅ Setup.exe      → Installeur Windows (~100 MB)
+    ✅ Portable.exe   → Version sans installation (~100 MB)
+    
+    Vous pouvez distribuer ces fichiers à vos utilisateurs !
+
+
+📚 DOCUMENTATION DISPONIBLE
+═══════════════════════════════════════════════════════════════════════
+
+    Si vous voulez plus de détails :
+    
+    🎯 Démarrage rapide
+       ├─ AIDE_RAPIDE.txt            (1 page)
+       ├─ VISUAL_GUIDE.txt           (Visuel complet)
+       └─ START_HERE.txt             (Point de départ)
+    
+    📖 Documentation complète
+       ├─ COMPILATION_PRÊTE.md       (Tout ce qu'il faut savoir)
+       ├─ RÉSUMÉ_COMPILATION.md      (Vue d'ensemble)
+       └─ GUIDE_COMPILATION.md       (Guide détaillé)
+    
+    🔧 Technique
+       ├─ NOTES_IMPORTANTES.md       (À lire en cas de problème)
+       └─ BUILD_INSTRUCTIONS.md      (Documentation technique)
+
+
+⚡ COMMANDE ULTRA-RAPIDE
+═══════════════════════════════════════════════════════════════════════
+
+    Windows :  Double-cliquez sur COMPILER.bat
+    
+    Mac/Linux : ./COMPILER.sh
+
+
+❓ PROBLÈMES FRÉQUENTS
+═══════════════════════════════════════════════════════════════════════
+
+    Problème                   Solution
+    ──────────────────────────────────────────────────────────────
+    "npm not found"            Installez Node.js (nodejs.org)
+    "Cannot find module"       Tapez : npm install
+    Erreur de privilèges       Exécutez en administrateur (Windows)
+    Build échoue               Lisez GUIDE_COMPILATION.md
+
+
+✅ CHECKLIST RAPIDE
+═══════════════════════════════════════════════════════════════════════
+
+    Avant de compiler :
+    
+    □ Node.js 18+ installé ?
+    □ Dépendances installées ? (npm install)
+    □ 2 GB d'espace disque libre ?
+    
+    Tout est OK ? Lancez COMPILER.bat !
+
+
+🎉 C'EST TOUT !
+═══════════════════════════════════════════════════════════════════════
+
+    Votre application est prête à être compilée.
+    
+    Il ne vous reste plus qu'à :
+    
+    1. Double-cliquer sur COMPILER.bat (Windows)
+       OU taper ./COMPILER.sh (Mac/Linux)
+    
+    2. Attendre 3-5 minutes
+    
+    3. Récupérer vos exécutables dans dist-electron/
+    
+    4. Distribuer à vos utilisateurs !
+
+
+═══════════════════════════════════════════════════════════════════════
+
+    🚀 PRÊT ? LANCEZ LA COMPILATION MAINTENANT !
+    
+    Windows    → COMPILER.bat
+    Mac/Linux  → ./COMPILER.sh
+
+═══════════════════════════════════════════════════════════════════════
+
+    © 2026 ARCHWAY SARL - Tous droits réservés

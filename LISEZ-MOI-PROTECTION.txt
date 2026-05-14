@@ -1,0 +1,105 @@
+================================================================================
+  🔒 SYSTÈME DE PROTECTION ACTIVÉ - ARCHWAY SARL
+  KoboCollect Photo Downloader
+================================================================================
+
+✅ L'APPLICATION EST MAINTENANT PROTÉGÉE !
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📋 PROTECTION MISE EN PLACE :
+
+  1. ✅ Authentification obligatoire
+     → Login : Custum
+     → Mot de passe : kobocom
+
+  2. ✅ Système de licence machine-locked
+     → Une licence = Un ordinateur uniquement
+     → Impossible de copier sur un autre PC
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🚀 DÉMARRAGE RAPIDE (3 ÉTAPES) :
+
+  ÉTAPE 1 : Générer des licences
+  ────────────────────────────────
+  Windows     → Double-cliquez sur GENERER_LICENCES.bat
+  macOS/Linux → ./GENERER_LICENCES.sh
+  
+  Résultat : Crée le fichier LICENSE_KEYS.json
+
+  ÉTAPE 2 : Tester l'application
+  ────────────────────────────────
+  npm run electron:dev
+  
+  → Se connecter avec : Custum / kobocom
+  → Copier le Machine ID affiché
+  → Ouvrir LICENSE_KEYS.json
+  → Copier la "permanentLicense" de "currentMachine"
+  → Coller dans l'app et activer
+
+  ÉTAPE 3 : Compiler l'application
+  ────────────────────────────────
+  Windows     → Double-cliquez sur COMPILER.bat
+  macOS/Linux → ./COMPILER.sh
+  
+  Résultat : Exécutables dans dist-electron/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📖 DOCUMENTATION COMPLÈTE :
+
+  → 🔒_PROTECTION_ACTIVÉE.md    (Vue d'ensemble)
+  → LICENCE_GUIDE.md            (Guide détaillé - À LIRE !)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🔐 IDENTIFIANTS PAR DÉFAUT :
+
+  Nom d'utilisateur : Custum
+  Mot de passe      : kobocom
+
+  ⚠️  Ces identifiants sont les mêmes pour toutes les installations
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📦 FICHIERS IMPORTANTS :
+
+  GENERER_LICENCES.bat/sh    → Générer des licences
+  LICENSE_KEYS.json          → Licences générées (à garder secret !)
+  LICENCE_GUIDE.md           → Documentation complète
+  🔒_PROTECTION_ACTIVÉE.md   → Vue d'ensemble du système
+
+  electron/license-manager.cjs → Gestionnaire de licences
+  electron/auth-manager.cjs    → Gestionnaire d'authentification
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🎯 POUR DISTRIBUER À UN CLIENT :
+
+  1. Compiler l'application (COMPILER.bat)
+  2. Le client lance l'app → récupère son Machine ID
+  3. Vous générez une licence pour ce Machine ID
+  4. Vous envoyez la clé au client
+  5. Le client active sa licence
+  6. ✅ Le client a accès (sur SON PC uniquement)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🛡️  SÉCURITÉ :
+
+  ✅ Authentification obligatoire (Custum / kobocom)
+  ✅ Licence liée à l'ordinateur (Machine ID unique)
+  ✅ Impossible de copier sur un autre PC
+  ✅ Protection anti-fraude intégrée
+
+  ❌ NE PEUT PAS être copié
+  ❌ NE PEUT PAS être transféré
+  ❌ NE PEUT PAS être partagé
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  © ARCHWAY SARL 2025 - Tous droits réservés
+  Logiciel sous licence - Non copiable d'un ordinateur à un autre
+
+================================================================================

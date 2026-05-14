@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="#2563EB"/>
+  
+  <!-- Camera Icon -->
+  <g transform="translate(128, 128)">
+    <!-- Camera body -->
+    <rect x="20" y="60" width="216" height="160" rx="20" fill="white" opacity="0.95"/>
+    
+    <!-- Lens -->
+    <circle cx="128" cy="140" r="60" fill="#2563EB"/>
+    <circle cx="128" cy="140" r="45" fill="white" opacity="0.3"/>
+    
+    <!-- Flash -->
+    <rect x="190" y="75" width="30" height="20" rx="5" fill="#FCD34D"/>
+    
+    <!-- Viewfinder -->
+    <rect x="50" y="30" width="156" height="20" rx="5" fill="white" opacity="0.8"/>
+  </g>
+  
+  <!-- NPI Text -->
+  <text x="256" y="400" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white" text-anchor="middle">NPI</text>
+</svg>
